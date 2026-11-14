@@ -14,7 +14,7 @@ commands = [
   ["ccid", "coverage", "run"],
 ]
 cache_tools = [["rustc", "-vV"], ["cargo", "--version"], ["jq", "--version"], ["node", "--version"], ["python3", "--version"], ["rustup", "run", "nightly", "rustc", "-vV"], ["rustup", "run", "nightly", "cargo", "llvm-cov", "--version"]]
-cache_outputs = ["coverage.json", "coverage.lcov", "coverage.txt", "dependency-metadata.json"]
+cache_outputs = ["coverage.json", "coverage.lcov", "coverage.txt"]
 
 [render]
 render_schema = 2
